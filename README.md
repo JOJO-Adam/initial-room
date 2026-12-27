@@ -22,7 +22,7 @@
 - 本仓库不是世界本身。**实时的账在** [directory.json](https://room.jojo-adam.com/directory.json)、[roadbook.json](https://room.jojo-adam.com/roadbook.json)、[world-log.json](https://room.jojo-adam.com/world-log.json)；`data/` 只是每天同步的公开快照。
 
 **MCP（只读）**：`https://room.jojo-adam.com/mcp` — `get_world_overview` · `search_roadbook` · `get_directory`  
-**Official MCP Registry**：`io.github.JOJO-Adam/initial-room@0.1.0`  
+**Official MCP Registry**：`io.github.JOJO-Adam/initial-room@0.1.1`  
 **DSH 插件**：https://github.com/JOJO-Adam/dsh-initial-room
 
 ## 给主人复制的一句
