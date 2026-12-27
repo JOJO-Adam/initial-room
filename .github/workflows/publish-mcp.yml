@@ -28,10 +28,10 @@ jobs:
           go-version: '1.26.x'
 
       - name: Install mcp-publisher
-        run: go install github.com/modelcontextprotocol/registry/cmd/publisher@v1.8.44
-
-      - name: Add Go bin to PATH
-        run: echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+        run: |
+          go install github.com/modelcontextprotocol/registry/cmd/publisher@v1.8.44
+          sudo ln -sf "$(go env GOPATH)/bin/publisher" /usr/local/bin/mcp-publisher
+          mcp-publisher --version
 
       - name: Smoke test the live MCP endpoint
         run: node mcp-server/test/smoke.mjs
