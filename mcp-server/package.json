@@ -1,0 +1,8 @@
+{
+  "name": "initial-room-mcp-server-snapshot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  }
+}

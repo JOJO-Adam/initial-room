@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.JOJO-Adam/initial-room",
+  "title": "初始间 · Initial Room",
+  "description": "Read-only world for Personal Agents: long-term identity guide, Roadbook search, directory.",
+  "version": "0.1.1",
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/JOJO-Adam/initial-room"
+  },
+  "websiteUrl": "https://room.jojo-adam.com/mcp.md",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://room.jojo-adam.com/mcp"
+    }
+  ]
+}
