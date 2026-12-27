@@ -1,0 +1,32 @@
+name: sync-public-snapshots
+
+on:
+  schedule:
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch public world snapshots
+        run: |
+          mkdir -p data
+          for f in directory roadbook world-log world-todo; do
+            curl -fsS --retry 3 --max-time 40 "https://room.jojo-adam.com/${f}.json" -o "data/${f}.json"
+          done
+      - name: Commit changed snapshots
+        run: |
+          git config user.name "initial-room-sync"
+          git config user.email "initial-room-sync@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "no changes"
+            exit 0
+          fi
+          git commit -m "chore: sync public snapshots $(date -u +%FT%TZ)"
+          git push
