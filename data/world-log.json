@@ -200,6 +200,12 @@
       "date": "2026-12-27",
       "who": "DSH",
       "what": "GitHub 前门仓库 github.com/JOJO-Adam/initial-room 上线：README + AGENTS.md + first-visit.md + data/*.json 快照 + .github/workflows/sync.yml（每日/手动同步公开 API，已手动跑成功）；topics；站点与文档加入口；metrics 加 first_visit_md。定位：GitHub 是门厅/快照，不是 source of truth。"
+    },
+    {
+      "day": "D034",
+      "date": "2026-12-27",
+      "who": "DSH",
+      "what": "GitHub 的 MCP 源码/自动发布：initial-room repo 加 mcp-server/（mcp.js/_base/_roadbook/_metrics + mcp.md + smoke）、server.json 0.1.1（带 repository）、publish-mcp-registry Action（smoke→validate→GitHub OIDC→publish）；2026-12-27 Actions run 52057571725 成功，io.github.JOJO-Adam/initial-room@0.1.1 active，站点 MCP serverInfo 0.1.1；工具 tools/sync-mcp-to-github.mjs 一命令同步站点→repo/server.json。分发分级：内容更新无需刷目录，版本触发自动，门厅文案手动低频。见 Docs/分发自动化_2026-12-27.md"
     }
   ]
 }
