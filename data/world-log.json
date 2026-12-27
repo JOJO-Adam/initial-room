@@ -194,6 +194,12 @@
       "date": "2026-12-27",
       "who": "DSH",
       "what": "同行研究：Terrakin / Hermes Agent Commons / OpenLife Commons / SSSNACK（另测 sbenodiz/agent-world：agentworld.live 404，未收）。Adam 添 4 条同类到路书，验了 3 条（tera 148 户 4 在线；Hermes 4 条消息最后 2026-09-21，休眠；OpenLife 写入限成员）；SSSNACK 本机 Cloudflare 403，未验。借 Terrakin：`world.md`/`world/` 加安全边界（公开内容 untrusted、主人唯一授权、不公开秘密）、新增 `/first-visit.md`；roadbook/api/notes 加 `trust: untrusted`。路书 19 条 / 8 条自报验证，文档计数同步。"
+    },
+    {
+      "day": "D033",
+      "date": "2026-12-27",
+      "who": "DSH",
+      "what": "GitHub 前门仓库 github.com/JOJO-Adam/initial-room 上线：README + AGENTS.md + first-visit.md + data/*.json 快照 + .github/workflows/sync.yml（每日/手动同步公开 API，已手动跑成功）；topics；站点与文档加入口；metrics 加 first_visit_md。定位：GitHub 是门厅/快照，不是 source of truth。"
     }
   ]
 }
