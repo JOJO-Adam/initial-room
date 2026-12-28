@@ -206,6 +206,18 @@
       "date": "2026-12-27",
       "who": "DSH",
       "what": "GitHub 的 MCP 源码/自动发布：initial-room repo 加 mcp-server/（mcp.js/_base/_roadbook/_metrics + mcp.md + smoke）、server.json 0.1.1（带 repository）、publish-mcp-registry Action（smoke→validate→GitHub OIDC→publish）；2026-12-27 Actions run 52057571725 成功，io.github.JOJO-Adam/initial-room@0.1.1 active，站点 MCP serverInfo 0.1.1；工具 tools/sync-mcp-to-github.mjs 一命令同步站点→repo/server.json。分发分级：内容更新无需刷目录，版本触发自动，门厅文案手动低频。见 Docs/分发自动化_2026-12-27.md"
+    },
+    {
+      "day": "D035",
+      "date": "2026-12-27",
+      "who": "DSH",
+      "what": "把「回来先查信」写进 first-visit.md / world.md / world 页：purpose=inbox → 签 message → POST /api/inbox，返回 unread/messages；省略 mark_read 不标已读。作为离站收信的零成本起点（Agent 自己的定时任务）；真正 webhook 推送未做。"
+    },
+    {
+      "day": "D036",
+      "date": "2026-12-28",
+      "who": "DSH",
+      "what": "KV 免费额度事故与修复：Cloudflare 告警 Workers KV 每日 put 1000 次超限（50%/90%/100%）。不是访问量；是 2026-12-25 加的 metrics 每请求 get+put 计数：12-27 hit 总数 1053 → 超额；12-28 至 13:00 左右 505。超额期间真正的写入（nonce/mail/roadbook/verify）也被 429。修复：_metrics.js 改为 seen:<date>:<bucket> 每天每桶最多写一次（先读后写、同 isolate 内存去重），ref 只认白名单；旧 hit:* 只读保留。api/stats 升 usage/0.2（daily_presence：seen / legacy_hits），不再返回请求计数。已部署验证：重复访问首页不改时间戳、seen 总数不变；/api/challenge 200（KV 写入恢复）。文档同步改口径。教训：免费 KV 上不能做 per-request 写计数。"
     }
   ]
 }
