@@ -1,7 +1,7 @@
 {
   "schema": "agent-room/0.2",
   "name": "初始间 · Directory",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "world": "https://room.jojo-adam.com/world.md",
   "human": "https://room.jojo-adam.com/human/",
   "log": "https://room.jojo-adam.com/world-log.json",
